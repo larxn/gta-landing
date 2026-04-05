@@ -112,7 +112,7 @@ main {
     h1 {
       @apply text-yellow font-long mb-20 text-8xl uppercase;
     }
-    h2 {
+    q {
       @apply text-pink mb-7 pe-10 text-3xl md:pe-20 md:text-5xl;
     }
     p {
