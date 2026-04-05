@@ -1,13 +1,17 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 
+import Hero from "./sections/Hero";
+import Navbar from "./sections/Navbar";
+
 gsap.registerPlugin(ScrollTrigger);
 
 function App() {
   return (
-    <>
-      <div className="underline">Hi</div>
-    </>
+    <main>
+      <Navbar />
+      <Hero />
+    </main>
   );
 }
 
